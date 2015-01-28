@@ -20,7 +20,7 @@ _*Scoring*: To receive full credit on the charter, teams must include a well-wri
 
 ## Values 
 
- * Our code adheres to carefully-crafted CodingStandards to make it readable and maintainable.
+ * Our code adheres to carefully-crafted [CodingStandards](https://github.com/agne16/CS441/wiki/CodingStandards) to make it readable and maintainable.
  * We value an adequate but rich feature set.
  * We value suggestions from clients; our products are created for them.
 
