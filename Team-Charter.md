@@ -2,6 +2,12 @@ Hey guys, I'm going to try a rough cut of the charter. You can change how you se
 
 TODO: 
 Establish job roles
+     Ideas:
+          Visual Layout Designer
+          Data Scraper
+          Documentation Guy?
+          GitHub Guy?
+
 Add one more operating goal.
 Delete grading criteria
 Delete this header
