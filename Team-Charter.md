@@ -1,15 +1,22 @@
 Hey guys, I'm going to try a rough cut of the charter. You can change how you see fit. The original example is in the page history or on Crenshaw's wiki page.
 
 TODO: 
+
 Establish job roles
+
      Ideas:
           Visual Layout Designer
+
           Data Scraper
+
           Documentation Guy?
+
           GitHub Guy?
 
 Add one more operating goal.
+
 Delete grading criteria
+
 Delete this header
 
 ## Mission 
