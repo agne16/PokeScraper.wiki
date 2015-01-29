@@ -51,7 +51,7 @@ _*Scoring*: To receive full credit on the charter, teams must include at least 2
 
 ## Operating Strategies 
 
- * *Regarding electronic communication...* "Texting shall be primary form of communication. E-mail and its related forms shall be the secondary form of communication."
+ * *Regarding electronic communication...* "Texting shall be the primary form of communication. E-mail and its related forms shall be the secondary form of communication."
 
  * *Regarding e-mail and texts...*  "All team members shall reply to electronic communications regarding the group project within 24 hours."
 
