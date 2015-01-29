@@ -2,21 +2,8 @@ Hey guys, I'm going to try a rough cut of the charter. You can change it as you 
 
 TODO: 
 
-Establish job roles
-
-     Ideas:
-          Visual Layout Designer
-
-          Data Scraper
-
-          Documentation Guy?
-
-          GitHub Guy?
+Establish job roles<br>
 We should just list one major role for each of us. The rest of the work is stuff we'll all be working together on.
-
-Add one more operating goal.
-
-Delete grading criteria
 
 Delete this header
 
@@ -47,8 +34,6 @@ _*Scoring*: To receive full credit on the charter, teams must include a well-wri
  * We value an adequate but rich feature set.
  * We value suggestions from clients; our products are created for them.
 
-_*Scoring*: To receive full credit on the charter, teams must include at least 2 values.  All teams must make a statement about their CodingStandards and include a description of CodingStandards used by the team._
-
 ## Operating Strategies 
 
  * *Regarding electronic communication...* "Texting shall be the primary form of communication. E-mail and its related forms shall be the secondary form of communication."
@@ -59,7 +44,7 @@ _*Scoring*: To receive full credit on the charter, teams must include at least 2
 
  * *Regarding the master branch...* "The team shall reserve the git master branch for the pristine, working code."
 
-_*Scoring*: To receive full credit on the charter, teams should list at least 5 operating goals._
+ * *Regarding pushing to remote repository...* "Each team member shall be responsible to ensure that his code is free of errors and bugs before pushing to the remote repository."
 
 ## Roles and Responsibilities 
 
@@ -72,13 +57,8 @@ _*Scoring*: To receive full credit on the charter, teams should list at least 5 
   * *Version Control Monitor(Micah hasn't used git like, at all. One of you two, maybe?)*:  Person who has an expertise in git, monitors check-ins by all team members, and affirms that the master branch is ready and working for pull by Dr. Crenshaw.
 <br>
 
-
-_*Scoring*: To receive full credit on the charter, teams should list at least 1 role per team member._
-
 ## Protocols 
 
 ### Meeting Protocol
 
 Group members are expected to attend all predetermined meetings. If a group member anticipates being either late or absent from a meeting, the remaining team members must be notified via text. In the case of absence, the absentee should be sent a summary of what they missed at the last meeting.
-
-_*Scoring*. To receive full credit on the charter, teams should list at least 1 protocol_
