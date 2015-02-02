@@ -1,14 +1,9 @@
-Hey guys, I'm going to try a rough cut of the charter. You can change it as you see fit. The original example is in the page history or on Crenshaw's wiki page.
-
-TODO: 
-
-Establish job roles<br>
-We should just list one major role for each of us. The rest of the work is stuff we'll all be working together on.
-
-Delete this header
 
 ## Mission
 
+STEAL POKEMON FOR PROFIT. <BR>
+EXPLOIT POKEMON FOR PROFIT.<BR>
+ALL POKEMON EXIST FOR THE GLORY OF TEAM CRENSHAW<BR>
 To show that data is beautiful, and to share this fact with the rest of the world by providing a rich browser experience. Our team is dedicated to ensuring our customers receive nothing less than the finest data visualization they have ever seen!<br>
 Also, 
 <div style="text-align:center;font-size:120%;">
@@ -48,13 +43,11 @@ _*Scoring*: To receive full credit on the charter, teams must include a well-wri
 
 ## Roles and Responsibilities 
 
-  * *Architect (Name here)*:  A software project is often the assembly of multiple components and technologies.  The architect is the person who talks with the multiple component developers to assure that the components may be successfully integrated.  The architect sometimes is in charge of technical integration of parts.
+  * *Architect (Robert)*:  A software project is often the assembly of multiple components and technologies.  The architect is the person who talks with the multiple component developers to assure that the components may be successfully integrated.  The architect sometimes is in charge of technical integration of parts.
 
-  * *Data Steward(T.J. mentioned wanting to do this?)*: Person who scrapes, assembles, and cleans up all data required by the project.  
+  * *Data Steward(T.J.)*: Person who scrapes, assembles, and creans up all data required by the project. Also responsible for making sure we all get our riferong rearning. 
 
-  *  *Documentation Czar(Micah, maybe?)*:  Person who performs final assembling and editing of any documentation submitted to Dr. Crenshaw and the Writer's Workshops to assure that writing is coherent, clear, and technically and grammatically correct.
-
-  * *Version Control Monitor(Micah hasn't used git like, at all. One of you two, maybe?)*:  Person who has an expertise in git, monitors check-ins by all team members, and affirms that the master branch is ready and working for pull by Dr. Crenshaw.
+  *  *Documentation Czar(Micah)*:  Person who performs final assembling and editing of any documentation submitted to Dr. Crenshaw and the Writer's Workshops to assure that writing is coherent, clear, and technically and grammatically correct.
 <br>
 
 ## Protocols 
