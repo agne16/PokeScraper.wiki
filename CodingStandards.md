@@ -1,5 +1,5 @@
 ## Bracket Style 
-* Opening brackets should be placed on the a separate line as the scope that is being created.
+* When creating a new scope, opening and closing curly brackets should be on their own line. For example:
 
 ```JavaScript
 for(var i = 0; i < info.data.byteLength; i++) 
