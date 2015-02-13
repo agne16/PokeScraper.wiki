@@ -1,8 +1,8 @@
-### Test Session Suite _0, 1, 2, or 3_.
+### Test Session Suite P-0-00.
 
-**Product Name**: _The team's chosen product name_.
+**Product Name**: _PokéScraper_
 
-**Team Members**: _Listed alphabetically by last name, the names of the team members._
+**Team Members**: _T.J. Agne, Micah Alconcel, Robert Morgan_
 
 ### Setup Information
 
