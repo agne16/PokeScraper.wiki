@@ -13,7 +13,7 @@
 
 ### Tests
 
-**Test Case Number**: P2-0-00.
+**Test Case Number**: P-0-00.
 
 **Author**: T.J. Agne
 
