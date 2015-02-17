@@ -13,15 +13,13 @@
 
 ### Tests
 
-_Every test description in the suite must have the following in this exact format:_
-
 **Test Case Number**: P-2-00.
 
 **Author**: T.J. Agne
 
 **Name**: "Loading images from API"
 
-**Purpose**: Confirm that JavaScript can successfully request an image from API and load it to HTML webpage.
+**Purpose**: Confirm that JavaScript can successfully request an image from the API and load it to an HTML webpage.
 
 **Precondition**: Computer is turned on and has access to a network connection. Google Chrome is installed on the computer.  
 
@@ -40,5 +38,3 @@ Browser will have a display similar to the image below. The date and time will i
 
 
 ----
-
-_Each test in the suite should end with a horizontal rule indicated the completion of the test description._
