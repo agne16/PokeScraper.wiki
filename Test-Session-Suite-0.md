@@ -1,8 +1,8 @@
 ### Test Session Suite 0
 
-**Product Name**: _PokéScraper_
+**Product Name**: PokéScraper
 
-**Team Members**: _T.J. Agne, Micah Alconcel, Robert Morgan_
+**Team Members**: T.J. Agne, Micah Alconcel, Robert Morgan
 
 ### Setup Information
 
@@ -13,7 +13,7 @@
 
 ### Tests
 
-**Test Case Number**: P-0-00.
+**Test Case Number**: P2-0-00
 
 **Author**: T.J. Agne
 
@@ -38,3 +38,51 @@ Browser will have a display similar to the image below. The date and time will i
 
 
 ----
+**Test Case Number**: P2-0-01
+
+**Author**: T.J. Agne
+
+**Name**: "Calculate and display Body Mass Index (BMI)"
+
+**Purpose**: Confirm that JavaScript can successfully obtain height and weight of a Pokemon, convert to correct units in order to calculate and add BMI to HTML.
+
+**Precondition**: Computer is turned on and has access to a network connection. Google Chrome is installed on the computer.  
+
+**Steps**: 
+
+1. In the project folder, navigate to PokeScraperWeb
+1. Use Google Chrome to load bmi.html
+1. Follow the series of prompts that appear (three of them). The default inputs (1, 9, 6) are adequate for the purposes of the test. _Do note that inputting a larger range (inputs one and two) will require more time to load everything._
+
+**Postcondition**: 
+
+Browser will have a display similar to the image below. A table will be made using the range Pokemon IDs from the Pokedex. A Pokemon's image, ID, name, description, height, weight, and BMI will be shown on the table.  A refresh button is also added if you would like to see the prompts again.
+
+_It should also be noted that server information is incomplete for Pokemon 650 above. The webpage does not crash, but calculations return NaN._
+
+![](http://i.imgur.com/Sm76bdH.png)
+
+----
+**Test Case Number**: P2-0-02
+
+**Author**: T.J. Agne
+
+**Name**: "Gather and do calculations on Pokemon's Base Stats"
+
+**Purpose**: Confirm that JavaScript can successfully obtain base stats in order to calculate combat value and display on HTML.
+
+**Precondition**: Computer is turned on and has access to a network connection. Google Chrome is installed on the computer.  
+
+**Steps**: 
+
+1. In the project folder, navigate to PokeScraperWeb
+1. Use Google Chrome to load stats.html
+1. Follow the series of prompts that appear (two of them). The default inputs (1 and 9) are adequate for the purposes of the test. _Do note that inputting a larger range (inputs one and two) will require more time to load everything._
+
+**Postcondition**: 
+
+Browser will have a display similar to the image below. A table will be made using the range Pokemon IDs from the Pokedex. A Pokemon's image, ID, name, base stats, and BMI will be shown on the table.  A refresh button is also added if you would like to see the prompts again.
+
+_It should also be noted that server information is incomplete for Pokemon 650 above. The webpage does not crash, but BMI calculations return NaN._
+
+![](http://i.imgur.com/Tx1Q6IQ.png)
