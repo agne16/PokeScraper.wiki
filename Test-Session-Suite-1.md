@@ -19,7 +19,7 @@
 
 **Name:** "Loading images from API"
 
-**Purpose:** Confirm that JavaScript can successfully obtain the Pokemon's primary and (if applicable) secondary type, and display it in an HTML webpage.
+**Purpose:** Confirm that JavaScript can successfully obtain the Pokemon's primary and (if applicable) secondary type, and display it in an HTML webpage. Also to confirm that JavaScript can output the <a> tag to HTML correctly.
 
 **Precondition:** Computer is turned on and has access to a network connection. Google Chrome is installed on the computer.
 
@@ -27,7 +27,9 @@
 
 1. In the project folder, navigate to PokeScraperWeb
 1. Use Google Chrome to load stats.html
+1. Look at the column labelled "types" for a few seconds. The page should look something like the image below, with different Pokemon appearing based on what indexes were entered at the prompt upon opening the page.
+1. Click on one of the Pokemon images.
 
 
 **Postcondition:**
-Browser will display a table similar to what is shown below. The Pokemon listed will be based on the indexes typed into the prompt. The table shown below uses a START index of "1" and an END index of "9".
+The Bulbapedia article for the Pokemon clicked will open in a new tab. Affirm that the article is indeed for the Pokemon you clicked.
