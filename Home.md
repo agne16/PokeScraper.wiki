@@ -1,13 +1,13 @@
 Welcome to the CS441 Software Engineering wiki!
 
 ### Project Members
-T.J. Agne
+ * T.J. Agne
+ * Micah Alconcel
  * Robert Morgan
- * 
- * 
 
 ### Test Suites
  * [Test Suite 0](https://github.com/agne16/CS441/wiki/Test-Session-Suite-0)
+ * [Test Suite 1](https://github.com/agne16/CS441/wiki/Test-Session-Suite-1)
 
 
 ### Other Pages
