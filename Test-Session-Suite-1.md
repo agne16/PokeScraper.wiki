@@ -28,8 +28,10 @@
 1. In the project folder, navigate to PokeScraperWeb
 1. Use Google Chrome to load stats.html
 1. Look at the column labelled "types" for a few seconds. The page should look something like the image below, with different Pokemon appearing based on what indexes were entered at the prompt upon opening the page.
+![huehuehue](http://i574.photobucket.com/albums/ss181/Hugh_Jepenis/table.png)
 1. Click on one of the Pokemon images.
 
 
 **Postcondition:**
-The Bulbapedia article for the Pokemon clicked will open in a new tab. Affirm that the article is indeed for the Pokemon you clicked.
+The Bulbapedia article for the Pokemon clicked will open in a new tab. Affirm that the article is indeed for the Pokemon you clicked. Clicking Charmander, for example, should bring you to the article for <a href="http://bulbapedia.bulbagarden.net/wiki/Charmander_(Pok%C3%A9mon)">Charmander.</a>
+![](http://i574.photobucket.com/albums/ss181/Hugh_Jepenis/charmanderchar.png)
