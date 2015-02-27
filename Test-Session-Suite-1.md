@@ -19,7 +19,7 @@
 
 **Name:** "Loading images from API"
 
-**Purpose:** Confirm that JavaScript can successfully obtain the Pokemon's primary and (if applicable) secondary type, and display it in an HTML webpage. Also to confirm that JavaScript can output the <a> tag to HTML correctly.
+**Purpose:** Confirm that JavaScript can successfully obtain the Pokemon's primary and (if applicable) secondary type, and display it in an HTML webpage. Also to confirm that JavaScript can output the `<a>` tag to HTML correctly.
 
 **Precondition:** Computer is turned on and has access to a network connection. Google Chrome is installed on the computer.
 
