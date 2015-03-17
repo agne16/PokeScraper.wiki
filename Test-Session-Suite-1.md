@@ -1,4 +1,4 @@
-### Test Session Suite 0
+### Test Session Suite 1
 
 **Product Name**: PokéScraper
 
@@ -17,21 +17,18 @@
 
 **Author:** Micah Alconcel
 
-**Name:** "Loading images from API"
+**Name:** "Visualizing a Graph"
 
-**Purpose:** Confirm that JavaScript can successfully obtain the Pokemon's primary and (if applicable) secondary type, and display it in an HTML webpage. Also to confirm that JavaScript can output the `<a>` tag to HTML correctly.
+**Purpose:** Demonstrate that a scatter chart can be made to visualize our data, showing the correlation between BMI and the Attack stat of a Pokemon.
 
 **Precondition:** Computer is turned on and has access to a network connection. Google Chrome is installed on the computer.
 
 **Steps:**
 
 1. In the project folder, navigate to PokeScraperWeb
-1. Use Google Chrome to load stats.html
-1. Look at the column labelled "types" for a few seconds. The page should look something like the image below, with different Pokemon appearing based on what indexes were entered at the prompt upon opening the page.
-![huehuehue](http://i574.photobucket.com/albums/ss181/Hugh_Jepenis/table.png)
-1. Click on one of the Pokemon images.
+1. Use Google Chrome to load bmi-attack-shart.html
+
 
 
 **Postcondition:**
-The Bulbapedia article for the Pokemon clicked will open in a new tab. Affirm that the article is indeed for the Pokemon you clicked. Clicking Charmander, for example, should bring you to the article for <a href="http://bulbapedia.bulbagarden.net/wiki/Charmander_(Pok%C3%A9mon)">Charmander.</a>
-![](http://i574.photobucket.com/albums/ss181/Hugh_Jepenis/charmanderchar.png)
+The chart should look similar to the one shown below:
