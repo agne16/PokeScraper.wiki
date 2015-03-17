@@ -26,9 +26,12 @@
 **Steps:**
 
 1. In the project folder, navigate to PokeScraperWeb
-1. Use Google Chrome to load bmi-attack-shart.html
+1. Use Google Chrome to load bmi-attack-chart.html
+1. Follow the prompts that appear on the page.
+1. Find your favorite Pokemon and hover over its dot.
 
 
 
 **Postcondition:**
 The chart should look similar to the one shown below:
+![](http://i574.photobucket.com/albums/ss181/Hugh_Jepenis/bmi-attack.png)
