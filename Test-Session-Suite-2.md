@@ -15,7 +15,7 @@
 
 **Test Case Number:** P2-2-00
 
-**Author:** Micah Alconcel
+**Author:** T.J. Agne
 
 **Name:** "Redrawing a Graph"
 
