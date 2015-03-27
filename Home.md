@@ -8,7 +8,7 @@ Welcome to the CS441 Software Engineering wiki!
 ### Test Suites
  * [Test Suite 0](https://github.com/agne16/CS441/wiki/Test-Session-Suite-0)
  * [Test Suite 1](https://github.com/agne16/CS441/wiki/Test-Session-Suite-1)
-
+ * [Test Suite 2](https://github.com/agne16/CS441/wiki/Test-Session-Suite-2)
 
 ### Other Pages
  * [Coding Standards](https://github.com/agne16/CS441/wiki/CodingStandards)
