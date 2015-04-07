@@ -15,11 +15,11 @@
 
 **Test Case Number:** P2-2-00
 
-**Author:** T.J. Agne
+**Author:** Micah Alconcel
 
 **Name:** "Redrawing a Graph"
 
-**Purpose:** Demonstrate that a scatter chart can be made to visualize our data, showing the correlation between BMI and the Attack stat of a Pokemon. Additionally, a set of buttons labeled Previous and Next will redraw the graph to show only a preset number of Pokemon 
+**Purpose:** To demonstrate that buttons can now be used to enhance your browsing experience.  
 
 **Precondition:** Computer is turned on and has access to a network connection. Google Chrome is installed on the computer.
 
@@ -27,13 +27,16 @@
 
 1. In the project folder, navigate to PokeScraperWeb
 1. Use Google Chrome to load bmi-attack-chart.html
-1. Follow the prompts that appear on the page.
-1. Find your favorite Pokemon and hover over its dot.
+1. The page should open up like this:
+![](http://i574.photobucket.com/albums/ss181/Hugh_Jepenis/bmi-attack-before.png)
+
+1. Hit the "Next 6" button. Wait a bit for it to load.
+
 
 
 
 **Postcondition:**
 The chart should look similar to the one shown below:
-![](http://i574.photobucket.com/albums/ss181/Hugh_Jepenis/bmi-attack.png)
+![](http://i574.photobucket.com/albums/ss181/Hugh_Jepenis/bmi-attack-after.png)
 
-A Previous and Next button (not pictured) will allow the user to traverse the Pokedex entries in increments of six.
+A "Previous 6" and "Next 6" button (pictured) will allow the user to traverse the Pokedex entries in increments of six.
