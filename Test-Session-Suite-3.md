@@ -30,7 +30,7 @@
 1. The page should open up like this:
 ![](http://i574.photobucket.com/albums/ss181/Hugh_Jepenis/pokescrape1.png)
 
-1. Enter the name of your favorite Gen 1-5 Pokemon in the search box. Type in Glaceon if you don't know any.
+1. Enter the name of your favorite Gen 1-5 Pokemon in the search box. Type in idk if you're a CASUAL and don't know any.
 1. Hit the "Search" button. Wait a bit for it to load.
 
 
