@@ -26,7 +26,7 @@
 **Steps:**
 
 1. In the project folder, navigate to PokeScraperWeb
-1. Use Google Chrome to load bmi-attack-chart.html
+1. Use Google Chrome to load Pokescraper.html
 1. The page should open up like this:
 ![](http://i574.photobucket.com/albums/ss181/Hugh_Jepenis/pokescrape1.png)
 
