@@ -1,4 +1,4 @@
-### Test Session Suite 2
+### Test Session Suite 3
 
 **Product Name**: PokéScraper
 
@@ -17,7 +17,7 @@
 
 **Author:** Micah Alconcel
 
-**Name:** "Redrawing a Graph"
+**Name:** "EVERYTHING (should) BE WORKIN'!"
 
 **Purpose:** To demonstrate that more buttons can be used to enhance browsing experience.
 
@@ -28,16 +28,16 @@
 1. In the project folder, navigate to PokeScraperWeb
 1. Use Google Chrome to load bmi-attack-chart.html
 1. The page should open up like this:
-![](http://i574.photobucket.com/albums/ss181/Hugh_Jepenis/bmi-attack-before.png)
+![](http://i574.photobucket.com/albums/ss181/Hugh_Jepenis/pokescrape1.png)
 
-1. Enter the name of your favorite Gen 1-5 Pokemon in the search box. Type in Squirtle if you don't know any.
-1. Hit the "Search" button. Wait a bit for it to load. If you choose a Pokemon from Gen 2 or later, expect it to take a while.
+1. Enter the name of your favorite Gen 1-5 Pokemon in the search box. Type in Glaceon if you don't know any.
+1. Hit the "Search" button. Wait a bit for it to load.
 
 
 
 
 **Postcondition:**
 The chart should look similar to the one shown below:
-![](http://i574.photobucket.com/albums/ss181/Hugh_Jepenis/bmi-attack-after.png)
+![](http://i574.photobucket.com/albums/ss181/Hugh_Jepenis/pokescrape2.png)
 
 The Pokemon you searched for by name should be displayed.
